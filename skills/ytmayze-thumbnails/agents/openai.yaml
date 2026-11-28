@@ -1,0 +1,4 @@
+interface:
+  display_name: "@ytmayze Thumbnails and Titles"
+  short_description: "Develop thumbnail and title pairs from sketch to final"
+  default_prompt: "Use $ytmayze-thumbnails to develop thumbnail and title pairs for this video, from rough layouts to a final set."
