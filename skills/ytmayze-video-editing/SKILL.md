@@ -37,6 +37,7 @@ Load only the skills needed for the pass, if available. The public kit includes 
 | Contextual jokes, captions, lyric typography or CTA presentation | `$ytmayze-engagement` |
 | Editable animated insert or reference adaptation with HyperFrames | `$ytmayze-hyperframes-inserts` plus the installed HyperFrames skill |
 | Save, inspect or adapt a reusable effect/layout or laptop shortcut composite | `$ytmayze-effect-presets` |
+| Thumbnail and title for the finished video | `$ytmayze-thumbnails` |
 
 A focused request can be completed directly. For a broad pass, use a small cue list: moment, viewer problem, proposed treatment, event anchor, protected material, and review needed. Prioritize corrections that make the action understandable before increasing spectacle. Avoid unrelated cleanup or adding every available treatment to each moment. Use the creator’s chosen editor and workflow; these skills do not require another general video-editing skill.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0-preview — 2026-11-28
+
+- Added a thumbnails and titles skill: rough layouts, pose and expression options, title-thumbnail pairs, polished comps, likeness from real footage, feedback rounds and post-launch tests.
+- Added a living thumbnail style guide that is updated after each thumbnail job.
+
 ## 0.2.0-preview — 2026-11-27
 
 - Added a vertical plugin demo skill for feed hooks, native product proof, voice-to-beat contrast, and targeted revisions.

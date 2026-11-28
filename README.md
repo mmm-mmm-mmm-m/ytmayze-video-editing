@@ -1,6 +1,6 @@
 # ytmayze video editing
 
-A developing set of nine agent skills for music-production tutorials and short vertical plugin demos. The kit covers FL Studio framing, musical pacing, reactive effects, action-matched sound, contextual humor, and editable inserts.
+A developing set of ten agent skills for music-production tutorials and short vertical plugin demos. The kit covers FL Studio framing, musical pacing, reactive effects, action-matched sound, contextual humor, editable inserts, and thumbnail and title design.
 
 [human written: start]
 
@@ -16,9 +16,9 @@ These skills were built from two real edits, **making slop** (https://youtu.be/S
 npx skills add mmm-mmm-mmm-m/ytmayze-video-editing
 ```
 
-Choose all nine skills in the installer. To ask your agent to install them:
+Choose all ten skills in the installer. To ask your agent to install them:
 
-> Install all nine skills from https://github.com/mmm-mmm-mmm-m/ytmayze-video-editing. Inspect them first, preserve any existing same-named skills, and tell me where they were installed. Do not edit any media yet.
+> Install all ten skills from https://github.com/mmm-mmm-mmm-m/ytmayze-video-editing. Inspect them first, preserve any existing same-named skills, and tell me where they were installed. Do not edit any media yet.
 
 In Codex, invoke the main skill with `$ytmayze-video-editing`. In Claude Code, use `/ytmayze-video-editing`.
 
@@ -49,6 +49,7 @@ See [Usage](docs/USAGE.md) for a fuller prompt and workflow. The agent needs acc
 | `ytmayze-engagement` | Contextual memes, captions, lyric typography and CTA cards |
 | `ytmayze-hyperframes-inserts` | Editable HyperFrames inserts with source-audio timing |
 | `ytmayze-effect-presets` | Reusable editable effects, layouts and composites |
+| `ytmayze-thumbnails` | Thumbnail and title pairs, from rough sketches to a tested final set |
 
 Sound, framing, pacing and entertainment layers are areas this workflow explores. Results depend on the footage, tools, direction and review; no outcome is guaranteed.
 
