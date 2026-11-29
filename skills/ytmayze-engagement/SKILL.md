@@ -32,3 +32,5 @@ Make a CTA an integrated visual beat with purposeful placement, entrance and a f
 Real product UI and actual actions should remain authentic; stylized scenery and game imagery may support them. Keep the viewer able to understand that a playful product bridge leads to a real tool. Do not turn a stylistic request into automatic face swaps or reuse of an unrelated movie clip.
 
 Apply authorized edits in an editable copy, respecting locked timing. Review the gag continuously with its source audio and the surrounding performance. Treat a technically successful render as a draft until the relevant creative review occurs. Read [engagement examples](references/examples.md) when adapting an older motif.
+
+For short-form (Shorts, Reels, TikTok) humor, pacing, sound effects and payoff patterns, read the [short-form study](references/short-form-study.md).

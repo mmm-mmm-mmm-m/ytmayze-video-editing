@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0-preview — 2026-11-29
+
+- Added a short-form study to the engagement skill: humor, pacing, sound and payoff patterns from five music-production and gameplay Shorts, and how to apply them to a plugin demo.
+- Added lessons on camera-on-top vertical layouts from wide captures, UI-size scaling, two pump families, vertical pump variants and one-click pump buttons to the effect presets catalog.
+
 ## 0.4.0-preview — 2026-11-28
 
 - Added a motion graphics skill for fast, clean kinetic-type visual aids: one word per beat, emoji and real objects standing in for words, pop-ins and one-letter-per-frame type-ons, with frame-level timings and HyperFrames recipes.

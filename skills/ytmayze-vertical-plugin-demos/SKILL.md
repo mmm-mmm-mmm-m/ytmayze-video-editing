@@ -9,6 +9,8 @@ description: "Plan, edit, or review short vertical product releases and music-pl
 
 Start from the strongest approved cut or reference passage. For each revision, write down what to borrow, what to change, and what to carry forward intact. Name the ranges and source takes. Protect related choices across picture, timing, narration, beat, annotations, and delivery. Make a named editable copy. A request to fix the cursor, for example, changes its path and linked click cues. Compare the gesture against the surrounding pace and mix.
 
+For the joke structure, pacing and sound of short-form edits, read `ytmayze-engagement`'s [short-form study](../ytmayze-engagement/references/short-form-study.md).
+
 Start with the promise a viewer can understand from the first image or a short line. Think through the sequence with sound off. Let the viewer see the problem, the product's result, a readable action that connects the two, and the next step. Choose how much proof belongs in the hook. A clear still can introduce the result and save the animation or sound for Play. An early working preview can earn attention when it makes an unfamiliar promise clear. Test the actual footage and opening line before choosing.
 
 Use native product captures for the action and result. Edit out waiting and secondary settings if the core action still reads. Give the viewer time to see a click or drag complete. Enlarge the control or result while honoring requests to show the whole plugin. Use one cue to lead the eye to the actual target. Confirm it tracks through pans and zooms. If the edit uses a mock interaction, make sure the approved claim is backed by the real product behavior.
