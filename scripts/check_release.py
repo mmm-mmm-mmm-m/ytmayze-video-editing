@@ -17,6 +17,7 @@ SKILLS = {
     "ytmayze-video-editing", "ytmayze-frame-daw", "ytmayze-pace-music",
     "ytmayze-reactive-vfx", "ytmayze-design-sound", "ytmayze-engagement",
     "ytmayze-hyperframes-inserts", "ytmayze-effect-presets", "ytmayze-vertical-plugin-demos",
+    "ytmayze-motion-graphics",
     "ytmayze-thumbnails",
 }
 ROOT_FILES = {"README.md", "CONTRIBUTING.md", "CHANGELOG.md", "VERSION", ".gitignore", "LICENSE", "LICENSE.txt"}

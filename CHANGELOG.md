@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0-preview — 2026-11-28
+
+- Added a motion graphics skill for fast, clean kinetic-type visual aids: one word per beat, emoji and real objects standing in for words, pop-ins and one-letter-per-frame type-ons, with frame-level timings and HyperFrames recipes.
+- Added a living motion style guide, measured frame by frame from the creator's chosen references.
+
 ## 0.3.0-preview — 2026-11-28
 
 - Added a thumbnails and titles skill: rough layouts, pose and expression options, title-thumbnail pairs, polished comps, likeness from real footage, feedback rounds and post-launch tests.
