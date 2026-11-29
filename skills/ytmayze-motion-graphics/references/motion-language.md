@@ -63,7 +63,7 @@ tl.fromTo(el, { rotation: -18 }, { rotation: 0, duration: f(10), ease: "elastic.
 
 **Object stands in for a letter.** Put the object inside the line at about 0.86 em and pop it on the frame its letter would have typed; type the rest after it. It may idle slowly once landed (a gear turning), never pulse.
 
-**Selection highlight.** A box behind the word in translucent system blue scales X from 0 to 1, left origin, over 6 frames (`power3.out`). Handles pop at each end, the right one 5 frames later. Put `isolation: isolate` on the word wrapper so the box sits behind the text.
+**Selection highlight.** A highlighter-yellow box behind the word (`rgba(255,214,0,.62)`; the creator chose yellow over blue so it stands out) scales X from 0 to 1, left origin, over 6 frames (`power3.out`). Handles pop at each end, the right one 5 frames later. Put `isolation: isolate` on the word wrapper so the box sits behind the text.
 
 **Zoom through.**
 
@@ -82,6 +82,29 @@ The same values as keyframes, untested in a specific editor until a preset is sa
 - Pop: scale 0 / 105 / 100% at frames 0 / 3 / 7, ease-out from the first key; rotation −18 / +6 / −2 / 0 at 0 / 4 / 7 / 10.
 - Type-on: per letter, opacity holds at 0 until its frame; position X +14 px to 0 over 2 frames, ease-out.
 - Zoom through: scale 100 to 900% over 8 frames with a steep ease-in; cut at the last key.
+
+## Layout rules (every graphic)
+
+- **Headers are big:** about 12% of frame height (130 px at 1080p), top-centred. Rows are about 7%, labels about 4%. The creator's note on the first tests was that titles were far too small.
+- **Emoji and logos inside a header or row are 1 em**, the same size as the text, including emoji that act out the line. Size them in `em`, not px.
+- **Labels are centred on their object by construction.** Give each node a fixed box, centre the media inside it, and give the label the same left and width with centred text. Never place a label by eye.
+- **Rotate backgrounds** (sky timelapse, grids, contour lines, footage plates, paper) to keep things interesting, and darken a plate behind white type.
+
+## Explain mode
+
+When the voiceover explains something, the one-word crisp beat is not enough. Explain mode keeps the same motion but holds state so the viewer can follow:
+
+| The voiceover… | Device |
+|---|---|
+| lists questions, features or rules | **List that builds:** rows type on as each is spoken; the active row is ink with a highlight sweep on its key word, earlier rows step back to 50% |
+| walks through a process | **Chain or loop:** real objects (app logo, a real screenshot, a real recording) pop on their words, arrows draw between them, a red X lands on "failed" and a loop arrow draws back on "again" |
+| describes something footage can show | **Footage plus checklist:** the real clip changes on each spoken feature while a checklist fills in beside it; a big check lands on the verdict |
+| gives a real number or comparison | **Unit bars:** bars built from real units (one tile per event) with a counter, no axes or gridlines; only numbers that are in the narration or a log |
+
+- Earlier items stay on screen, and every item holds long enough to read.
+- Draw arrows as SVG paths animated by dash offset, and show the arrowhead as a separate shape when the draw finishes (a marker would appear before the line).
+- Verdicts are check and X marks, never words.
+- Time every item to the narration's word timings (a local speech-to-text pass with word timestamps works), and review with the narration muxed in.
 
 ## Beat template (one narration phrase, about 2 s)
 
