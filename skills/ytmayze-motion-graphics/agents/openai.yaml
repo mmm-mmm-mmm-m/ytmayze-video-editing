@@ -1,0 +1,4 @@
+interface:
+  display_name: "@ytmayze Motion Graphics"
+  short_description: "Fast, clean kinetic-type visual aids with emoji and real objects"
+  default_prompt: "Use $ytmayze-motion-graphics to plan and build crisp motion-graphic beats for this passage."
