@@ -34,6 +34,6 @@ Use it for the joke, the edit, the sound and the reason people keep watching. Fr
 | 0–1.5 s: the target image full frame, comment-style caption, a boom on frame 1 | Pattern 1 |
 | Time-lapse of the hand attempt (minutes squeezed to seconds, with a fast-typing bed and a ▶▶ label) | Patterns 2 and 4 |
 | The "cooked" reveal: red circle and arrow pop on, a reaction caption, a sad sting | Patterns 5 and 6 |
-| The clean plugin demo: whole window visible, a few clicks with click foley, the result lands | `ytmayze-vertical-plugin-demos` |
+| The clean plugin demo: jump-cut clicks, escalating punch-ins on each click target, click foley, and the result landing on the final click | `ytmayze-vertical-plugin-demos` |
 | Payoff: the target image over the plugin's result, an impact pump (black and white with a colour flash) and a boom, full beat | Pattern 4 and a short-impact preset |
-| End within about a second: a 🥀 sticker pop or a hard stop that loops | Patterns 7 and 10 |
+| End on the beat at full level: a hard stop that loops. The creator cut the planned 🥀 sticker. | Patterns 7 and 10 |

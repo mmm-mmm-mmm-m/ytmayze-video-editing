@@ -21,6 +21,18 @@ Use the separate voice and beat tracks. Find the frames where the viewer should 
 
 Keep source time continuous when a held screen sits over a playing beat. Match the restored picture to the musical position at Play. An intentional audio cut belongs on a motivated phrase boundary and needs a listening pass. Sync mouse-down, drag, release, and clicks to the visible actions. Apply more detailed foley guidance from `$ytmayze-design-sound` when needed.
 
+## Click sequences and the reveal (from the creator's own touch-ups)
+
+The creator re-edited a "bad by hand, perfect with the plugin" Short before posting it. These became defaults:
+
+- **No black frame.** Put a plain DAW backdrop, such as an empty piano roll, behind any still, and give the hook caption its own space above the subject.
+- **Jump-cut the waits.** Cut every pause between clicks, even half a second, as well as cursor travel and loading screens.
+- **Escalating punch-ins.** Zoom harder onto each click target than the last, up to about 4x on the final button. Then snap back to the whole plugin in about 2 frames.
+- **Click foley.** Put a real mouse-click sample at full level on each visible click frame. A quiet swish can lead into the cut.
+- **The reveal lands on the final click,** with the flash, pump and boom. If the recording never shows the full result cleanly, use a screenshot of it.
+- **Meme overlays:** align any overlay on the result exactly, hold it for a few frames, and fade it out within a second. Then let the result sit for about 2 s before the beat plays.
+- **End on the beat.** Cut while it is still at full level, with no closing sticker.
+
 ## Finish for the feed
 
 Compose the export in the intended aspect ratio, then check physical cropping and interface coverage as separate problems. Protect the visual subject, legible controls, text, and CTA in the full range of motion. Tighten the source framing around the main subject before enlarging the whole card into a risky gutter. Choose a CTA that reads on mute and conveys the intended action. Test the last-to-first join if the edit is meant to loop.
