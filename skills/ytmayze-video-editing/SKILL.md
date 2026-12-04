@@ -52,7 +52,7 @@ A focused request can be completed directly. For a broad pass, use a small cue l
 
 ## Preserve and verify
 
-For EffectCraft project changes, read [edit integrity](references/edit-integrity.md). Keep ordinary picture, camera, sound and effects accessible; use precomps when a composite actually benefits. Do not lock layers as an organizing shortcut. Avoid cleanup of uncertain/hidden assets unless requested.
+For EffectCraft project changes, read [edit integrity](references/edit-integrity.md). Keep ordinary picture, camera, sound and effects accessible; use precomps when a composite actually benefits. Do not lock layers as an organizing shortcut. Avoid cleanup of uncertain/hidden assets unless requested. Keep the timeline ready for manual cuts. Place new layers with their cue as you edit, then run the timeline stack check before handing off the project.
 
 Verify at the scale of the change: compare the intended property changes and protected timing/audio, then watch the affected passage continuously with its lead-in and return. Frame snapshots catch composition; playback catches motion; listening catches mix and comic timing. State which checks actually happened. Technical success, an inspected preview, and user creative acceptance are separate facts. If audio/video review is unavailable, label it pending.
 

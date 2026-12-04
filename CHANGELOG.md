@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0-preview — 2026-12-03
+
+- Added timeline organization guidance for editable handoffs and manual ripple cuts.
+- Added a read-only EffectCraft checker that finds scattered layers and checks that cleanup preserves timing, project data, and overlap order.
+
 ## 0.5.0-preview — 2026-11-29
 
 - Added a short-form study to the engagement skill: humor, pacing, sound and payoff patterns from five music-production and gameplay Shorts, and how to apply them to a plugin demo.
